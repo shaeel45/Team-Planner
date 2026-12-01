@@ -5,7 +5,11 @@ A responsive Kanban workspace for managing Personal and Team tasks with role-bas
 ## Preview
 
 - **Personal Workspace:** Isolated task board with quick status controls, drag-and-drop card reordering, and a 5-task free tier counter (`4/5 free tasks`).
+<img width="1367" height="943" alt="image" src="https://github.com/user-attachments/assets/f589548f-2162-4a9d-90a6-1a01a822753a" />
+
 - **Team Workspace:** Dedicated team board featuring overdue tracking, an interactive **Role Selector** (`Owner`, `Member`, `Guest`), and isolated task state.
+<img width="1361" height="944" alt="image" src="https://github.com/user-attachments/assets/444abbba-8cb6-427a-a847-bd9fcc314fd8" />
+
 
 ## Features
 
